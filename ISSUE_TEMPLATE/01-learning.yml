@@ -1,0 +1,78 @@
+name: Learning
+description: Research and understand a technical concept.
+title: '[LEARNING] '
+labels:
+- 'type: learning'
+body:
+- type: dropdown
+  id: domain
+  attributes:
+    label: Technical domain
+    options:
+    - Networking
+    - Linux and operating systems
+    - Containers and Kubernetes
+    - Distributed systems
+    - Data engineering
+    - Storage
+    - Cloud and infrastructure as code
+    - Security
+    - Observability and reliability
+    - Performance and capacity
+    - General
+  validations:
+    required: true
+- type: textarea
+  id: objective
+  attributes:
+    label: Learning objective
+    description: What do you want to understand and why?
+  validations:
+    required: true
+- type: textarea
+  id: outcomes
+  attributes:
+    label: Learning outcomes
+    description: List specific questions you should be able to answer.
+  validations:
+    required: true
+- type: dropdown
+  id: proficiency
+  attributes:
+    label: Target proficiency
+    options:
+    - Awareness
+    - Working
+    - Practitioner
+    - Expert
+  validations:
+    required: true
+- type: textarea
+  id: application
+  attributes:
+    label: Data engineering relevance
+    description: How does this apply to a real data platform?
+  validations:
+    required: false
+- type: textarea
+  id: resources
+  attributes:
+    label: Resources and references
+    description: Resources and references
+  validations:
+    required: false
+- type: textarea
+  id: evidence
+  attributes:
+    label: Evidence
+    description: Links to notes, diagrams or related labs.
+  validations:
+    required: false
+- type: checkboxes
+  id: completion
+  attributes:
+    label: Completion checklist
+    options:
+    - label: Learning outcomes addressed
+    - label: Handbook updated
+    - label: Understanding demonstrated or assessed

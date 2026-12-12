@@ -1,0 +1,59 @@
+name: Task
+description: Track general engineering or maintenance work.
+title: '[TASK] '
+labels:
+- 'type: task'
+body:
+- type: dropdown
+  id: domain
+  attributes:
+    label: Technical domain
+    options:
+    - Networking
+    - Linux and operating systems
+    - Containers and Kubernetes
+    - Distributed systems
+    - Data engineering
+    - Storage
+    - Cloud and infrastructure as code
+    - Security
+    - Observability and reliability
+    - Performance and capacity
+    - General
+  validations:
+    required: true
+- type: textarea
+  id: objective
+  attributes:
+    label: Objective
+    description: What needs doing and why?
+  validations:
+    required: true
+- type: textarea
+  id: scope
+  attributes:
+    label: Scope and approach
+    description: Scope and approach
+  validations:
+    required: false
+- type: textarea
+  id: criteria
+  attributes:
+    label: Definition of done
+    description: What must be true before closing?
+  validations:
+    required: true
+- type: textarea
+  id: dependencies
+  attributes:
+    label: Dependencies or related issues
+    description: Dependencies or related issues
+  validations:
+    required: false
+- type: checkboxes
+  id: completion
+  attributes:
+    label: Completion checklist
+    options:
+    - label: Work completed
+    - label: Relevant evidence linked

@@ -1,0 +1,81 @@
+name: Bug
+description: Report and investigate a defect.
+title: '[BUG] '
+labels:
+- 'type: bug'
+body:
+- type: dropdown
+  id: domain
+  attributes:
+    label: Technical domain
+    options:
+    - Networking
+    - Linux and operating systems
+    - Containers and Kubernetes
+    - Distributed systems
+    - Data engineering
+    - Storage
+    - Cloud and infrastructure as code
+    - Security
+    - Observability and reliability
+    - Performance and capacity
+    - General
+  validations:
+    required: true
+- type: textarea
+  id: summary
+  attributes:
+    label: Problem description
+    description: Describe the failure and its impact.
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: Environment
+    description: Versions, deployment and relevant configuration.
+  validations:
+    required: false
+- type: textarea
+  id: reproduction
+  attributes:
+    label: Steps to reproduce
+    description: Steps to reproduce
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behaviour
+    description: Expected behaviour
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual behaviour
+    description: Actual behaviour
+  validations:
+    required: true
+- type: textarea
+  id: logs
+  attributes:
+    label: Logs and diagnostics
+    description: Remove secrets and sensitive information.
+  validations:
+    required: false
+- type: textarea
+  id: rootcause
+  attributes:
+    label: Root cause and proposed fix
+    description: Root cause and proposed fix
+  validations:
+    required: false
+- type: checkboxes
+  id: completion
+  attributes:
+    label: Completion checklist
+    options:
+    - label: Root cause investigated
+    - label: Fix verified
+    - label: Regression test added or reason documented

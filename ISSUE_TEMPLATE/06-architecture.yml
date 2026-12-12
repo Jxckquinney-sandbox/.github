@@ -1,0 +1,81 @@
+name: Architecture
+description: Evaluate a design or record an architectural decision.
+title: '[ARCHITECTURE] '
+labels:
+- 'type: architecture'
+body:
+- type: dropdown
+  id: domain
+  attributes:
+    label: Technical domain
+    options:
+    - Networking
+    - Linux and operating systems
+    - Containers and Kubernetes
+    - Distributed systems
+    - Data engineering
+    - Storage
+    - Cloud and infrastructure as code
+    - Security
+    - Observability and reliability
+    - Performance and capacity
+    - General
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Context and problem statement
+    description: Context and problem statement
+  validations:
+    required: true
+- type: textarea
+  id: requirements
+  attributes:
+    label: Requirements and constraints
+    description: Include security, cost, scale and reliability.
+  validations:
+    required: false
+- type: textarea
+  id: options
+  attributes:
+    label: Options considered
+    description: Compare alternatives and trade-offs.
+  validations:
+    required: true
+- type: textarea
+  id: decision
+  attributes:
+    label: Proposed decision and rationale
+    description: Proposed decision and rationale
+  validations:
+    required: false
+- type: textarea
+  id: consequences
+  attributes:
+    label: Consequences and risks
+    description: Consequences and risks
+  validations:
+    required: false
+- type: textarea
+  id: validation
+  attributes:
+    label: Validation approach and success measures
+    description: Validation approach and success measures
+  validations:
+    required: false
+- type: textarea
+  id: adr
+  attributes:
+    label: ADR and diagram links
+    description: ADR and diagram links
+  validations:
+    required: false
+- type: checkboxes
+  id: completion
+  attributes:
+    label: Completion checklist
+    options:
+    - label: Alternatives evaluated
+    - label: Decision and rationale recorded
+    - label: Risks and trade-offs documented

@@ -1,0 +1,74 @@
+name: Feature
+description: Implement a new platform or engineering capability.
+title: '[FEATURE] '
+labels:
+- 'type: feature'
+body:
+- type: dropdown
+  id: domain
+  attributes:
+    label: Technical domain
+    options:
+    - Networking
+    - Linux and operating systems
+    - Containers and Kubernetes
+    - Distributed systems
+    - Data engineering
+    - Storage
+    - Cloud and infrastructure as code
+    - Security
+    - Observability and reliability
+    - Performance and capacity
+    - General
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem or motivation
+    description: Why is this capability needed?
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed implementation
+    description: Describe the desired functionality.
+  validations:
+    required: true
+- type: textarea
+  id: criteria
+  attributes:
+    label: Acceptance criteria
+    description: List measurable conditions for completion.
+  validations:
+    required: true
+- type: textarea
+  id: dependencies
+  attributes:
+    label: Dependencies and constraints
+    description: Dependencies and constraints
+  validations:
+    required: false
+- type: textarea
+  id: impact
+  attributes:
+    label: Security, reliability and performance considerations
+    description: Security, reliability and performance considerations
+  validations:
+    required: false
+- type: textarea
+  id: testing
+  attributes:
+    label: Testing approach
+    description: Testing approach
+  validations:
+    required: false
+- type: checkboxes
+  id: completion
+  attributes:
+    label: Completion checklist
+    options:
+    - label: Acceptance criteria met
+    - label: Tests and validation completed
+    - label: Documentation updated where applicable
