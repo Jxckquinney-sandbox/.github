@@ -1,0 +1,67 @@
+name: Documentation
+description: Create or improve engineering documentation.
+title: '[DOCUMENTATION] '
+labels:
+- 'type: documentation'
+body:
+- type: dropdown
+  id: domain
+  attributes:
+    label: Technical domain
+    options:
+    - Networking
+    - Linux and operating systems
+    - Containers and Kubernetes
+    - Distributed systems
+    - Data engineering
+    - Storage
+    - Cloud and infrastructure as code
+    - Security
+    - Observability and reliability
+    - Performance and capacity
+    - General
+  validations:
+    required: true
+- type: textarea
+  id: objective
+  attributes:
+    label: Documentation objective
+    description: Documentation objective
+  validations:
+    required: true
+- type: textarea
+  id: audience
+  attributes:
+    label: Intended audience
+    description: Intended audience
+  validations:
+    required: false
+- type: textarea
+  id: scope
+  attributes:
+    label: Content and scope
+    description: Content and scope
+  validations:
+    required: true
+- type: textarea
+  id: references
+  attributes:
+    label: Source material and related issues
+    description: Source material and related issues
+  validations:
+    required: false
+- type: textarea
+  id: criteria
+  attributes:
+    label: Acceptance criteria
+    description: Acceptance criteria
+  validations:
+    required: true
+- type: checkboxes
+  id: completion
+  attributes:
+    label: Completion checklist
+    options:
+    - label: Content is technically accurate
+    - label: Examples and links checked
+    - label: Relevant index or navigation updated

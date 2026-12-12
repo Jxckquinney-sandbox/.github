@@ -1,0 +1,81 @@
+name: Practical Lab
+description: Build, experiment with or troubleshoot infrastructure.
+title: '[PRACTICAL LAB] '
+labels:
+- 'type: lab'
+body:
+- type: dropdown
+  id: domain
+  attributes:
+    label: Technical domain
+    options:
+    - Networking
+    - Linux and operating systems
+    - Containers and Kubernetes
+    - Distributed systems
+    - Data engineering
+    - Storage
+    - Cloud and infrastructure as code
+    - Security
+    - Observability and reliability
+    - Performance and capacity
+    - General
+  validations:
+    required: true
+- type: textarea
+  id: objective
+  attributes:
+    label: Lab objective
+    description: What will this experiment demonstrate?
+  validations:
+    required: true
+- type: textarea
+  id: environment
+  attributes:
+    label: Environment and prerequisites
+    description: Tools, versions, resources and dependencies.
+  validations:
+    required: false
+- type: textarea
+  id: steps
+  attributes:
+    label: Experiment steps
+    description: Include setup, failure injection and recovery where relevant.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected results
+    description: What observations would demonstrate success?
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: Actual results and findings
+    description: Actual results and findings
+  validations:
+    required: false
+- type: textarea
+  id: cleanup
+  attributes:
+    label: Cleanup and cost considerations
+    description: Cleanup and cost considerations
+  validations:
+    required: false
+- type: textarea
+  id: related
+  attributes:
+    label: Related learning issues and evidence
+    description: Related learning issues and evidence
+  validations:
+    required: false
+- type: checkboxes
+  id: completion
+  attributes:
+    label: Completion checklist
+    options:
+    - label: Lab is reproducible
+    - label: Expected and actual results recorded
+    - label: Cleanup instructions documented
